@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f8ff;
+}
+.app {
+  max-width: 50vw;
+  margin: 36px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  -webkit-box-shadow: 0 6px 30px rgba(20, 30, 60, 0.06);
+  box-shadow: 0 6px 30px rgba(20, 30, 60, 0.06);
+  height: 25vh;
+}
+.controls {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 8px;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+input[type="text"] {
+  -webkit-box-flex: 1;
+  -ms-flex: 1;
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+}
+button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+.canvas {
+  height: 75%;
+  border: 1px dashed #e6edf9;
+  margin-top: 18px;
+  border-radius: 8px;
+}
+.letters-inline {
+  line-height: 1.6;
+}
+.char {
+  position: absolute;
+  padding: 2px 4px;
+  border-radius: 4px;
+  display: inline-block;
+  cursor: -webkit-grab;
+  cursor: grab;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  white-space: pre;
+  -webkit-transition: left 0.12s ease, top 0.12s ease,
+    -webkit-transform 0.12s ease, -webkit-box-shadow 0.12s ease;
+  transition: left 0.12s ease, top 0.12s ease, -webkit-transform 0.12s ease,
+    -webkit-box-shadow 0.12s ease;
+  -o-transition: transform 0.12s ease, left 0.12s ease, top 0.12s ease,
+    box-shadow 0.12s ease;
+  transition: transform 0.12s ease, left 0.12s ease, top 0.12s ease,
+    box-shadow 0.12s ease;
+  transition: transform 0.12s ease, left 0.12s ease, top 0.12s ease,
+    box-shadow 0.12s ease, -webkit-transform 0.12s ease,
+    -webkit-box-shadow 0.12s ease;
+  background: transparent;
+  color: #0f172a;
+  font-weight: 500;
+}
+.char.selected {
+  color: #007bff;
+}
+.char.dragging {
+  cursor: -webkit-grabbing;
+  cursor: grabbing;
+  -webkit-box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  z-index: 1000;
+}
+.sel-rect {
+  position: absolute;
+  border: 2px dashed rgba(37, 99, 235, 0.9);
+  background: rgba(37, 99, 235, 0.08);
+  pointer-events: none;
+  z-index: 900;
+  border-radius: 6px;
+}
